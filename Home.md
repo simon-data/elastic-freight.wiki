@@ -1,1 +1,1 @@
-Welcome to the es-index-generation wiki!
+Welcome to the wiki
