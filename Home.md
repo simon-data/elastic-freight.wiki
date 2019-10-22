@@ -1,1 +1,1 @@
-Welcome to the elastic-freight wiki!
+Welcome to the es-index-generation wiki!
